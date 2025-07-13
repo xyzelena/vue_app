@@ -1,10 +1,11 @@
 <script setup>
+import { ref } from 'vue'
+
+const currentDate = ref(new Date().toLocaleDateString())
 </script>
 
 <template>
-  <div>
-    Hello World
-  </div>
+  <h1>{{ currentDate }}</h1>
 </template>
 
 <style scoped></style>
