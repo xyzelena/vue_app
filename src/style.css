@@ -4,22 +4,28 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --font: "Montserrat", sans-serif;
+  --font: "Roboto", sans-serif;
 
-  --color-primary: #FFFFFF;
-  --color-bg: #343D4B;
-  --color-primary-inverted: #000000;
-  --color-bg-card: #272E37;
-  --color-bg-main: #222831;
+  --bg-main: #F0F4F8;
+  --color-main: #222222;
 
-  --gradient: linear-gradient(91deg, rgba(144, 217, 224, 0.90) 0.2%, rgba(84, 96, 230, 0.90) 100%);
-  --gradient: linear-gradient(256deg, rgba(144, 217, 224, 0.90) 9.04%, rgba(84, 96, 230, 0.90) 100%);
+  --color-button: #fff;
+
+  --bg-button-blue: #008BFE;
 }
 
 body {
-  margin: 0;
   min-height: 100vh;
-  font-family: var(--font-family);
-  background-color: var(--color-bg);
-  color: var(--color-primary);
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  display: grid;
+  place-items: center;
+  align-content: center;
+
+  font-family: var(--font);
+  background-color: var(--bg-main);
+  color: var(--color-main);
 }
