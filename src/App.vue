@@ -1,11 +1,17 @@
 <script setup>
-import { ref } from 'vue'
-
-const currentDate = ref(new Date().toLocaleDateString())
+import AppButton from './components/AppButton.vue';
 </script>
 
 <template>
-  <h1>{{ currentDate }}</h1>
+  <main class="main">
+    <AppButton>Search</AppButton>
+  </main>
 </template>
 
-<style scoped></style>
+<style scoped>
+.main {
+  background: var(--color-bg-card);
+  padding: 60px 50px;
+  border-radius: 25px;
+}
+</style>
