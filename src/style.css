@@ -12,14 +12,16 @@
   --color-bg-card: #272E37;
   --color-bg-main: #222831;
 
-  --gradient: linear-gradient(91deg, rgba(144, 217, 224, 0.90) 0.2%, rgba(84, 96, 230, 0.90) 100%);
-  --gradient: linear-gradient(256deg, rgba(144, 217, 224, 0.90) 9.04%, rgba(84, 96, 230, 0.90) 100%);
+  --gradient_main: linear-gradient(91deg, rgba(144, 217, 224, 0.90) 0.2%, rgba(84, 96, 230, 0.90) 100%);
+  --gradient_additional: linear-gradient(256deg, rgba(144, 217, 224, 0.90) 9.04%, rgba(84, 96, 230, 0.90) 100%);
 }
 
 body {
   margin: 0;
   min-height: 100vh;
   font-family: var(--font-family);
-  background-color: var(--color-bg);
-  color: var(--color-primary);
+
+  display: grid;
+  place-items: center;
+  align-content: center;
 }
